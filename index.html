@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+    <style>
+        .date{
+            margin-right: 185px;
+        }
+        #nava{
+            margin-right: 125px;
+        }
+        .posi{
+            margin-left: 70px;
+        }
+        #lang{
+            margin-right: 175px;
+        }
+        .pass{
+            margin-left: 35px;
+        }
+    .butt{
+        margin-right: 400px;
+    }
+    </style>
+</head>
+<body style="text-align: center;">
+    <h1><b>Application form</b></h1>
+    <div>
+    <label type="text">First Name:</label>
+    <input type="text">
+    <label type="text">Last Name:</label>
+    <input type="text">
+    </div><br>
+    <div class="date">
+    <label type="date">Date of birth:</label>
+    <input type="date">
+    <label type="Age">Age:</label>
+    <input type="number" id="Age" name="Age" min="1" max="120">
+    </div><br>
+    <div id="nava">
+    <label type="gender">Gender:</label>
+    <select type="gender">
+        <option>Male</option>
+        <option>Female</option>
+  
+    </select>
+    <label type="Email">Enter email:</label>
+    <input type="email"><br><br>
+    </div>
+     <div class="posi">
+            <label>Positions Available:</label>
+            <input type="radio" name="positions" value="Junior Developer"> Junior Developer
+            <input type="radio" name="positions" value="Mid-level Developer"> Mid-level Developer
+            <input type="radio" name="positions" value="Senior Developer"> Senior Developer
+        </div> <br>
+    <div id="lang">
+        <label type="checkbox">Programming language:</label>
+        <input type="checkbox" name="languages" value="Java">Java
+        <input type="checkbox" name="languages" value="CSS">CSS
+        <input type="checkbox" name="languages" value="Python">Python
+    </div><br>
+    <div class="pass">
+        <label type="password">Password</label>
+        <input type="password">
+        <label type="password">Conform password</label>
+        <input type="password">
+    </div>
+    <br>
+    <div class="butt">
+        <button>submit</button>
+        <button>reset</button>
+    </div>
+</body>
+</html>
